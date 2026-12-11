@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Správným směrem – přihlášení</title>
+    <link rel="icon" type="image/svg+xml" href="./zamek/favicon.svg" />
+    <link rel="stylesheet" href="./zamek/zamek.css" />
+  </head>
+  <body>
+    <main class="zamek">
+      <p class="zamek__znacka">Správným směrem</p>
+      <h1>Interní portál</h1>
+      <p class="zamek__pod" id="pod">Obsah je chráněný heslem.</p>
+      <form id="formular" hidden>
+        <label for="heslo">Heslo</label>
+        <div class="zamek__pole">
+          <input id="heslo" name="heslo" type="password" autocomplete="current-password" required autofocus />
+          <button type="button" id="ukazat" class="zamek__ukazat" aria-controls="heslo" aria-label="Zobrazit heslo">Zobrazit</button>
+        </div>
+        <label class="zamek__pamatovat"><input id="pamatovat" type="checkbox" /> Zapamatovat na tomto zařízení na 30 dní</label>
+        <button type="submit" id="otevrit">Otevřít portál</button>
+        <p class="zamek__chyba" id="chyba" role="alert"></p>
+      </form>
+      <noscript><p class="zamek__chyba">Portál potřebuje zapnutý JavaScript.</p></noscript>
+    </main>
+    <script type="module" src="./zamek/zamek.js"></script>
+  </body>
+</html>

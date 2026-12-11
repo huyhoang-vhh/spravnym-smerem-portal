@@ -1,0 +1,137 @@
+/* Přihlašovací stránka zaheslované verze portálu. Stejné písmo a modrá jako portál. */
+/* Lato 2 s celou češtinou, jeden soubor na řez (kopie ze src/pismo/) */
+@font-face {
+  font-family: 'Lato';
+  font-weight: 400;
+  font-display: swap;
+  src: url('./lato-400.woff') format('woff');
+}
+@font-face {
+  font-family: 'Lato';
+  font-weight: 700 900;
+  font-display: swap;
+  src: url('./lato-700.woff') format('woff');
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+body {
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #f3f5fa;
+  color: #2b3350;
+  font: 400 17px/1.5 Lato, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-variant-ligatures: no-common-ligatures;
+}
+.zamek {
+  width: min(100%, 400px);
+  padding: 32px;
+  background: #fff;
+  border: 1px solid #dde3f1;
+  border-radius: 8px;
+}
+.zamek__znacka {
+  margin: 0 0 20px;
+  color: #012fa6;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+h1 {
+  margin: 0;
+  color: #012fa6;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.zamek__pod {
+  margin: 8px 0 24px;
+  color: #4a5168;
+}
+form {
+  display: grid;
+  gap: 8px;
+}
+form[hidden] {
+  display: none;
+}
+label {
+  font-size: 15px;
+  font-weight: 700;
+}
+.zamek__pole {
+  position: relative;
+}
+#heslo {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 96px 0 12px;
+  border: 1px solid #012fa6;
+  border-radius: 4px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+input:focus-visible,
+button:focus-visible {
+  outline: 2px solid #012fa6;
+  outline-offset: 2px;
+}
+.zamek__pamatovat {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+  font-weight: 400;
+}
+.zamek__pamatovat input {
+  width: 18px;
+  height: 18px;
+  accent-color: #012fa6;
+}
+button {
+  min-height: 48px;
+  border: 0;
+  border-radius: 4px;
+  background: #012fa6;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+button:hover {
+  background: #01227a;
+}
+/* „Zobrazit“ / „Skrýt“ u pole s heslem */
+.zamek__ukazat {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  bottom: 4px;
+  min-width: 84px;
+  min-height: 0;
+  padding: 0 10px;
+  background: transparent;
+  color: #012fa6;
+  font-size: 15px;
+}
+.zamek__ukazat:hover {
+  background: #eef2fb;
+}
+button[disabled] {
+  opacity: 0.6;
+  cursor: progress;
+}
+.zamek__chyba {
+  min-height: 1.5em;
+  margin: 4px 0 0;
+  color: #a3261b;
+  font-size: 15px;
+}
